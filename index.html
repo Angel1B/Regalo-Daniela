@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101824">
+  <title>Un regalo per Daniela</title>
+  <style>
+    :root{color-scheme:dark;--ink:#f7f0dc;--muted:#c7c0ad;--gold:#e4c477;--wine:#712f43;--panel:#172331;--line:#ffffff22}
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.6 Georgia,'Times New Roman',serif;background:radial-gradient(ellipse at 50% 0%,#263c4b 0,#101824 58%);}
+    body:before{content:"✦      ·       ✧          ·       ✦       ·       ✧";position:fixed;inset:1rem 0 auto;text-align:center;color:#e4c47777;letter-spacing:1.6rem;pointer-events:none}
+    main{width:min(760px,calc(100% - 32px));margin:0 auto;padding:72px 0 48px}.eyebrow{text-transform:uppercase;letter-spacing:.24em;color:var(--gold);font:600 .72rem/1.4 system-ui;text-align:center}.hero{text-align:center;padding:35px 20px 30px}.crest{font-size:2.5rem;color:var(--gold);margin-bottom:4px}h1{font-size:clamp(2rem,7vw,3.8rem);line-height:1.08;font-weight:400;margin:8px 0 14px}h1 em{color:var(--gold);font-style:normal}.hero p{color:var(--muted);max-width:500px;margin:0 auto}.card{background:linear-gradient(145deg,#1c2a38ee,#121d29f2);border:1px solid #e4c47744;border-radius:18px;padding:clamp(22px,5vw,38px);box-shadow:0 24px 70px #0005}.progress{display:flex;gap:8px;margin-bottom:26px}.progress span{height:3px;flex:1;background:#ffffff20;border-radius:2px}.progress span.on{background:var(--gold)}.step-label{font:600 .72rem system-ui;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}h2{font-size:1.65rem;font-weight:400;margin:6px 0 8px}.intro{color:var(--muted);margin:0 0 22px}.question{padding:18px 0;border-top:1px solid var(--line)}.question:first-of-type{border-top:0}.question p{margin:0 0 10px}.options{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}.option{display:flex;align-items:flex-start;gap:9px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;color:var(--muted);cursor:pointer;transition:.18s}.option:hover{border-color:var(--gold);color:var(--ink)}input[type=radio]{accent-color:var(--gold);margin-top:5px}.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px}.button{appearance:none;border:0;border-radius:999px;padding:12px 21px;background:var(--gold);color:#18202a;font:700 .95rem system-ui;cursor:pointer;text-decoration:none;transition:transform .15s,filter .15s}.button:hover{transform:translateY(-1px);filter:brightness(1.08)}.button:disabled{opacity:.45;cursor:not-allowed;transform:none}.hint,.status{font: .85rem/1.5 system-ui;color:var(--muted)}.status{min-height:1.4em;margin-top:14px}.datebox{display:grid;gap:8px;margin:20px 0}.datebox label{font-weight:600}.datebox input{max-width:320px;background:#0f1923;color:var(--ink);border:1px solid #ffffff44;border-radius:10px;padding:12px;font:1rem system-ui}.letter{border-left:2px solid var(--gold);padding:3px 0 3px 19px;margin:22px 0;color:var(--muted)}.letter strong{color:var(--ink)}.small{font: .78rem/1.5 system-ui;color:#aaa797;margin-top:18px}.hidden{display:none!important}.spark{color:var(--gold)}footer{text-align:center;color:#a9a18f;font: .75rem system-ui;padding:24px}
+    @media(max-width:520px){main{padding-top:55px}.actions{align-items:flex-start;flex-direction:column}.button{width:100%;text-align:center}.hint{order:2}}
+  </style>
+</head>
+<body>
+<main>
+  <header class="hero"><div class="crest" aria-hidden="true">✦</div><div class="eyebrow">Una sorpresa tra le pagine della magia</div><h1>Per <em>Daniela</em></h1><p>Un piccolo incantesimo natalizio preparato con affetto da Angelo Bonelli. Prima di aprire il tuo regalo, dimostra di avere la stoffa di una vera strega… o di un vero mago.</p></header>
+  <section class="card" aria-live="polite">
+    <div class="progress" aria-label="Avanzamento"><span class="on"></span><span></span><span></span></div>
+    <section id="quiz">
+      <div class="step-label">La prova di Hogwarts · 1 di 2</div><h2>Tre domande, Daniela</h2><p class="intro">Scegli una risposta per ogni domanda. La magia è dalla tua parte.</p>
+      <form id="quiz-form">
+        <div class="question"><p><strong>1.</strong> Qual è il binario da cui parte l'Hogwarts Express?</p><div class="options">
+          <label class="option"><input type="radio" name="q1" value="a"> 9¾</label><label class="option"><input type="radio" name="q1" value="b"> 10½</label><label class="option"><input type="radio" name="q1" value="c"> 7¾</label>
+        </div></div>
+        <div class="question"><p><strong>2.</strong> Qual è il Patronus di Hermione?</p><div class="options">
+          <label class="option"><input type="radio" name="q2" value="a"> Una lontra</label><label class="option"><input type="radio" name="q2" value="b"> Un gatto</label><label class="option"><input type="radio" name="q2" value="c"> Una cerva</label>
+        </div></div>
+        <div class="question"><p><strong>3.</strong> Quale creatura custodisce la Camera dei Segreti?</p><div class="options">
+          <label class="option"><input type="radio" name="q3" value="a"> Un drago</label><label class="option"><input type="radio" name="q3" value="b"> Un basilisco</label><label class="option"><input type="radio" name="q3" value="c"> Un ippogrifo</label>
+        </div></div>
+        <div class="actions"><span class="hint">Niente paura: puoi riprovare quante volte vuoi.</span><button class="button" type="submit">Invia le risposte <span aria-hidden="true">→</span></button></div><div class="status" id="quiz-status" role="status"></div>
+      </form>
+    </section>
+    <section id="redeem" class="hidden">
+      <div class="step-label">La prova superata · 2 di 2</div><h2>La magia ti ha riconosciuta <span class="spark">✦</span></h2><p class="intro">Bravissima! Il tuo regalo di Natale ti aspetta. Scegli il giorno in cui vuoi riscattarlo; potrai scaricare la lettera subito dopo.</p>
+      <div class="letter">Questo è il regalo di Natale per <strong>Daniela Marinelli</strong>, da parte di <strong>Angelo Bonelli</strong>.<br><span class="small">Con affetto e un pizzico di magia.</span></div>
+      <div class="datebox"><label for="redeem-date">Quando vuoi riscattare il regalo?</label><input id="redeem-date" type="date"><span class="hint">La scelta è solo un ricordo simbolico: il PDF sarà disponibile appena confermi.</span></div>
+      <div class="actions"><span class="hint">Il tuo momento speciale, alle tue condizioni.</span><button class="button" id="redeem-button" type="button" disabled>Riscatta e scarica il PDF <span aria-hidden="true">↓</span></button></div><div class="status" id="redeem-status" role="status"></div>
+    </section>
+  </section>
+  <footer>Una sorpresa preparata con affetto <span class="spark">✦</span></footer>
+</main>
+<script>
+  const form=document.querySelector('#quiz-form'), quiz=document.querySelector('#quiz'), redeem=document.querySelector('#redeem'), status=document.querySelector('#quiz-status');
+  const answers={q1:'a',q2:'a',q3:'b'};
+  form.addEventListener('submit',e=>{e.preventDefault();const data=new FormData(form);if([...Object.keys(answers)].some(k=>!data.get(k))){status.textContent='Completa tutte e tre le risposte prima di continuare.';return}const score=Object.keys(answers).filter(k=>data.get(k)===answers[k]).length;if(score<3){status.textContent=`Hai totalizzato ${score} su 3. Riprova: la Sala Comune ti aspetta!`;return}quiz.classList.add('hidden');redeem.classList.remove('hidden');document.querySelectorAll('.progress span')[1].classList.add('on');});
+  const date=document.querySelector('#redeem-date'), button=document.querySelector('#redeem-button'), redeemStatus=document.querySelector('#redeem-status');
+  const today=new Date(),todayLocal=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);date.min=todayLocal;date.value=todayLocal;button.disabled=false;
+  button.addEventListener('click',()=>{if(!date.value){redeemStatus.textContent='Scegli un giorno per il tuo riscatto.';return}const d=new Date(date.value+'T12:00:00').toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});try{localStorage.setItem('regalo-daniela-riscattato',date.value)}catch{}redeemStatus.textContent=`Regalo riscattato per il ${d}. Buon Natale, Daniela!`;const a=document.createElement('a');a.href='regalo.pdf';a.download='Lettera di Natale per Daniela.pdf';document.body.appendChild(a);a.click();a.remove();});
+</script>
+</body>
+</html>
